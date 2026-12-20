@@ -79,6 +79,19 @@ Unchecked items must have a tracked issue with owner and ETA.
 
 ## Data Retention & GDPR Compliance
 
+See [`docs/DATA_RETENTION_POLICY.md`](DATA_RETENTION_POLICY.md) for the full policy. The following items apply to every release:
+
+- [ ] **D1** — No new data categories introduced without updating `DATA_RETENTION_POLICY.md`
+- [ ] **D2** — Deletion jobs confirmed active: `purge-completed-tasks`, `purge-deregistered-agents`, `purge-wallet-reconciliation`
+- [ ] **D3** — Log anonymisation confirmed: no task payloads, private keys, or Venice AI prompt content in log output (extends T10)
+- [ ] **D4** — On-chain writes audited: only pseudonymous identifiers (wallet public keys, numeric values) written to Stellar contracts — no PII
+- [ ] **D5** — No open data subject requests (access, erasure, portability) older than 30 days
+- [ ] **D6** — Third-party DPAs confirmed current: Venice AI, cloud log aggregator, and database hosting DPAs reviewed and in force
+
+---
+
+## Data Retention & GDPR Compliance
+
 See [`docs/DATA_RETENTION_POLICY.md`](DATA_RETENTION_POLICY.md) for the full policy. The following checklist items apply to every release:
 
 - [ ] **D1** — Personal data handling reviewed: no new data categories introduced without updating `DATA_RETENTION_POLICY.md`
